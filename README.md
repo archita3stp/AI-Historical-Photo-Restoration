@@ -89,6 +89,24 @@ The final restored image is saved in the `final_results` folder.
 - Improve color accuracy across different lighting conditions and historical photographs.
 - Build a user-friendly web application for uploading and restoring photographs.
 
+  ## 🖼️ Restoration Results
+
+The following images demonstrate the different stages of the restoration pipeline.
+
+### 1. Original Damaged Photograph
+
+![Original Damaged Photo](sample_images/damaged_01.jpg)
+
+### 2. OpenCV Restored Photograph
+
+![OpenCV Restored Photo](sample_images/damaged_01_restored.png)
+
+### 3. Final AI Colorized Photograph
+
+![Final Colorized Photo](sample_images/damaged_01_final.png)
+
+The pipeline combines traditional image inpainting with AI-powered colorization to improve old and damaged photographs.
+
 ## 👩‍💻 Author
 
 **Archita Verma**
